@@ -60,7 +60,7 @@ const Hero = () => {
               Dentists, are you frustrated that you are working long hours but <span className="italic text-blue-600">not getting new clients?</span>
             </h1>
             <p className="text-2xl font-medium text-gray-900 mb-10 max-w-2xl leading-relaxed">
-              Dentists, we will get you <span className="text-blue-600">20 new leads in 30 days</span> or you pay nothing.
+              Dentists, we will <span className="text-blue-600">book 27 patients in 30 days</span> or you pay nothing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <button className="bg-black text-white px-8 py-4 rounded-full font-medium flex items-center justify-center gap-2 hover:scale-105 transition-transform group">
@@ -300,7 +300,7 @@ const CTA = () => {
             Dentists, are you frustrated that you are working long hours but <span className="italic text-blue-400">not getting new clients?</span>
           </h2>
           <p className="text-blue-400 text-xl font-bold mb-10 max-w-xl mx-auto">
-            Dentists, we will get you 20 new leads in 30 days or you pay nothing.
+            Dentists, we will book 27 patients in 30 days or you pay nothing.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <button className="bg-white text-black px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform">
